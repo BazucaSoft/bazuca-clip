@@ -1,6 +1,6 @@
 # Bazuca Clip
 
-Clipboard history at the mouse cursor — a lightweight alternative to Maccy.
+Clipboard history at the mouse cursor — an alternative to Maccy.
 
 ## Features
 
