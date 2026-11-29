@@ -21,13 +21,7 @@ macOS 12 or later, Apple silicon or Intel (one universal app).
 **System Settings › Privacy & Security**, scroll down and click **Open Anyway** next to "Bazuca Clip" (only the first time).
 4. Allow it in **System Settings › Privacy & Security › Accessibility** (it needs this to paste).
 
-To start it automatically at login, run once in Terminal:
-
-```sh
-"/Applications/Bazuca Clip.app/Contents/MacOS/Bazuca Clip" install
-```
-
-(`uninstall` removes it again.)
+The first time you open it, Bazuca Clip also starts at every login. To stop that, turn it off in **System Settings › General › Login Items**.
 
 Because the app isn't signed with a paid Apple certificate, macOS asks for the permissions again after each update.
 
